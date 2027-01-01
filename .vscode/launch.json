@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "ResolveIT backend",
+      "request": "launch",
+      "mainClass": "com.resolveit.ResolveItApplication",
+      "projectName": "resolveit-backend",
+      "cwd": "${workspaceFolder}/backend"
+    }
+  ]
+}
